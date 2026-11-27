@@ -1,0 +1,9 @@
+email-api/.env
+email-api/token.json
+email-api/credentials.json
+email-api/__pycache__/
+email-api/*.pyc
+email-api/.venv/
+email-api/venv/
+.venv/
+*.log

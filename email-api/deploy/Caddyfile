@@ -1,0 +1,8 @@
+# Substitua api.seudominio.com pelo domínio real apontado para a VPS.
+# Caddy obtém e renova o certificado HTTPS automaticamente.
+# Para rate limit por IP, use o plugin caddy-ratelimit ou o exemplo nginx.conf.example.
+
+api.seudominio.com {
+	encode gzip
+	reverse_proxy 127.0.0.1:8000
+}
